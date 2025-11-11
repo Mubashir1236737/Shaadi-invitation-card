@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>دعوت نامہ — دولہا محمد شہزاد</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap');
+
+body, html{
+  margin:0; padding:0;
+  width:100%; min-height:100%;
+  font-family:'Noto Nastaliq Urdu', Arial, sans-serif;
+  background: linear-gradient(135deg,#fffaf0,#fef6e4);
+  overflow-x:hidden;
+}
+
+.container{
+  width:100%; min-height:100%;
+  display:flex; justify-content:center; align-items:flex-start;
+  padding:20px 0;
+}
+
+.card-wrap{
+  position:relative;
+  width:100%; max-width:450px;
+  background:#fff;
+  padding:40px 20px 30px 20px;
+  overflow-y:auto;
+  box-sizing:border-box;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(183,110,121,0.15);
+}
+
+header{
+  display:flex; flex-direction:column; align-items:center; gap:8px;
+  line-height:1.4; position:relative; z-index:1;
+}
+.bismillah{font-size:24px; color:#b76e79; font-weight:700;}
+.title{font-size:32px; color:#b76e79; font-weight:900; letter-spacing:0.5px;}
+.subtitle{color:#555; font-size:16px; text-align:center; max-width:80%;}
+.invite-text{color:#333; font-size:18px; font-weight:700; margin-top:10px; text-align:center; max-width:90%; line-height:1.5;}
+
+/* Groom Box with petals images */
+.groom-box{
+  margin:20px auto;
+  padding:18px 25px;
+  max-width:350px;
+  background: linear-gradient(135deg,#ffe6f0,#ffd6e8);
+  border-radius:20px;
+  box-shadow: 0 8px 25px rgba(183,110,121,0.2);
+  position:relative;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.groom-box-text{
+  font-size:22px;
+  font-weight:800;
+  color:#b76e79;
+  text-align:center;
+}
+
+.petal-left, .petal-right{
+  width:40px; height:40px;
+  object-fit:contain;
+}
+.petal-left{ transform: rotate(-20deg); }
+.petal-right{ transform: rotate(20deg); }
+
+/* Details & messages */
+.details{margin-top:20px; text-align:center; z-index:1;}
+.father{color:#444; margin-top:6px; font-size:16px;}
+
+.message-boxes{margin-top:20px; display:flex; justify-content:center; position:relative; z-index:1;}
+.msg-box{
+  padding:20px; border-radius:16px;
+  max-width:80%; color:#333; font-size:16px; font-weight:600;
+  text-align:center; background:#fff0f3; border-left:4px solid #b76e79;
+  box-shadow:0 8px 20px rgba(183,110,121,0.12);
+}
+
+.venue{margin-top:14px; padding:12px; border-radius:10px; background:linear-gradient(90deg,#fff,#fef8f1); border:1px solid rgba(183,110,121,0.2); font-size:15px;}
+
+.dates{display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:16px;}
+.date-card{background:#fff;padding:14px 16px;border-radius:12px;border-left:4px solid #b76e79; min-width:150px; box-shadow:0 6px 20px rgba(183,110,121,0.1);}
+.date-title{font-weight:800;color:#b76e79;font-size:16px;}
+.date-sub{font-size:14px;color:#555;margin-top:6px;}
+
+.rsvp{margin-top:16px; background:linear-gradient(90deg,#fff,#fff7f2); padding:10px; border-radius:10px; border:1px solid rgba(240,201,135,0.25); display:flex; flex-direction:column; align-items:center; gap:6px;}
+.rsvp strong{color:#b76e79; font-size:16px;}
+
+.actions{display:flex; gap:10px; justify-content:center; margin-top:18px; z-index:1; flex-wrap:wrap;}
+.btn{background:#b76e79; color:#fff; border:none; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:700;}
+.btn.secondary{background:transparent;color:#b76e79;border:1px solid rgba(183,110,121,0.3);}
+
+footer{
+  margin-top:18px;
+  text-align:center;
+  color:#666;
+  font-size:14px;
+  position:relative;
+  z-index:1;
+}
+.footer-creator{
+  margin-top:6px;
+  font-size:12px;
+  color:#b76e79;
+}
+
+@media(max-width:600px){.date-card{min-width:120px}}
+
+/* Share Modal Styling */
+#shareModal{
+  display:none; position:fixed; top:0; left:0; width:100%; height:100%; 
+  background:rgba(0,0,0,0.5); justify-content:center; align-items:center; z-index:1000;
+}
+#shareModalContent{
+  background:#fff; border-radius:15px; padding:20px; max-width:350px; width:90%; text-align:center; position:relative;
+}
+#shareModalContent h3{margin-bottom:15px; color:#b76e79;}
+#shareModalContent button.shareOption{
+  padding:6px 12px; border:none; border-radius:6px; background:#b76e79; color:#fff; cursor:pointer; font-size:14px;
+}
+#shareModalContent button.shareOption:hover{background:#a55c6a;}
+#closeModal{
+  position:absolute; top:10px; right:10px; background:transparent; border:none; font-size:18px; cursor:pointer;
+}
+
+/* Skyscraper sticky */
+#skyscraperAd{
+  display:none;
+  position:fixed;
+  top:120px;
+  right:10px;
+  z-index:900;
+}
+@media(min-width:900px){#skyscraperAd{display:block;}}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="card-wrap" id="card">
+
+    <!-- Top Leaderboard 728x90 -->
+    <div style="text-align:center; margin-bottom:15px;">
+      <script type="text/javascript">
+        atOptions = {'key':'9e8a7afec0c8112fae8010e743465ba0','format':'iframe','height':90,'width':728,'params':{}};
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/9e8a7afec0c8112fae8010e743465ba0/invoke.js"></script>
+    </div>
+
+    <header>
+      <div class="bismillah">بِسْمِ اللہِ الرَّحْمٰنِ الرَّحِیمِ</div>
+      <div class="title">دعوتِ شادی</div>
+      <div class="subtitle">دلہا محمد شہزاد کی جانب سے آپ کو خوش آمدید کہتے ہیں اور محبت و خوشیوں کے ساتھ مدعو کرتے ہیں</div>
+      <div class="invite-text">
+        عزیز مہمان، دولہا محمد شہزاد اور اہلِ خانہ آپ کو اپنی شادی کی تقریب میں خاص طور پر مدعو کرتے ہیں۔ آپ کی موجودگی ہمارے لیے باعثِ اعزاز ہوگی اور ہماری خوشیوں کو دوبالا کرے گی۔
+      </div>
+    </header>
+
+    <div class="groom-box">
+      <img src="https://i.ibb.co/8rV1rV5/flower-petal.png" class="petal-left" />
+      <div class="groom-box-text">دلہا محمد شہزاد</div>
+      <img src="https://i.ibb.co/8rV1rV5/flower-petal.png" class="petal-right" />
+    </div>
+
+    <div class="details">
+      <div class="father" id="fatherName">ولدِ: بشیر احمد</div>
+
+      <div class="message-boxes">
+        <div class="msg-box box1">
+          اللہ تعالیٰ دولہا محمد شہزاد کی زندگی کو خوشیوں اور برکتوں سے بھر دے، آپ کی موجودگی ان کے لیے باعثِ اعزاز ہوگی اور یہ رشتہ ہمیشہ خوشیوں سے جگمگاتا رہے گا۔
+        </div>
+      </div>
+
+      <div class="venue" id="venue">مقام: منڈی عثمان والا</div>
+
+      <!-- Medium Rectangle 300x250 Ad -->
+      <div style="text-align:center; margin:15px 0;">
+        <script type="text/javascript">
+          atOptions = {'key':'a218158a32553c19cbbac105df11a4b7','format':'iframe','height':250,'width':300,'params':{}};
+        </script>
+        <script type="text/javascript" src="//www.highperformanceformat.com/a218158a32553c19cbbac105df11a4b7/invoke.js"></script>
+      </div>
+
+      <div class="dates">
+        <div class="date-card">
+          <div class="date-title">مہندی</div>
+          <div class="date-sub">20 نومبر 2025</div>
+        </div>
+        <div class="date-card">
+          <div class="date-title">بارات</div>
+          <div class="date-sub">21 نومبر 2025</div>
+        </div>
+        <div class="date-card">
+          <div class="date-title">ولیمہ</div>
+          <div class="date-sub">22 نومبر 2025</div>
+        </div>
+      </div>
+
+      <div class="rsvp">
+        <div>مزید معلومات کے لیے رابطہ کریں: ڈائل کریں</div>
+        <div><strong id="rsvpPhone">03067067730</strong></div>
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="shareBtn">شیئر کریں</button>
+        <button class="btn" id="musicToggle">🎵 Music On</button>
+        <button class="btn secondary" id="downloadBtn">PNG ڈاؤن لوڈ کریں</button>
+      </div>
+    </div>
+
+    <!-- Bottom Banner 468x60 -->
+    <div style="text-align:center; margin-top:20px;">
+      <script type="text/javascript">
+        atOptions = {'key':'206a3f8cd032f334b552c31b4b6ccce5','format':'iframe','height':60,'width':468,'params':{}};
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/206a3f8cd032f334b552c31b4b6ccce5/invoke.js"></script>
+    </div>
+
+    <footer>
+      اللہ آپ سب کو خوش رکھے — دولہا محمد شہزاد اور اہلِ خانہ
+      <div class="footer-creator">
+        کریئیٹر: مبشر علی | رابطہ نمبر: 03274546923
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<!-- Skyscraper 160x600 -->
+<div id="skyscraperAd">
+  <script type="text/javascript">
+    atOptions = {'key':'16a66220c837e8a898ee57eaa179e20d','format':'iframe','height':600,'width':160,'params':{}};
+  </script>
+  <script type="text/javascript" src="//www.highperformanceformat.com/16a66220c837e8a898ee57eaa179e20d/invoke.js"></script>
+</div>
+
+<!-- Background Music -->
+<audio id="bgAudio" src="MubasharAli.Html" loop autoplay muted></audio>
+
+<!-- Share Modal -->
+<div id="shareModal">
+  <div id="shareModalContent">
+    <h3>اپنے دوستوں کے ساتھ شیئر کریں</h3>
+    <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center;">
+      <button class="shareOption" data-platform="whatsapp">WhatsApp</button>
+      <button class="shareOption" data-platform="facebook">Facebook</button>
+      <button class="shareOption" data-platform="instagram">Instagram</button>
+      <button class="shareOption" data-platform="twitter">Twitter</button>
+      <button class="shareOption" data-platform="tiktok">TikTok</button>
+      <button class="shareOption" data-platform="youtube">YouTube</button>
+      <button class="shareOption" data-platform="copy">Copy Link</button>
+    </div>
+    <button id="closeModal">✕</button>
+  </div>
+</div>
+
+<script>
+// Details
+const fatherVal = 'بشیر احمد';
+const venueVal = 'منڈی عثمان والا';
+const rsvpPhoneVal = '03067067730';
+
+document.getElementById('fatherName').textContent = 'ولدِ: ' + fatherVal;
+document.getElementById('venue').textContent = 'مقام: ' + venueVal;
+document.getElementById('rsvpPhone').textContent = rsvpPhoneVal;
+
+// Background Music
+const bgAudio = document.getElementById('bgAudio');
+const musicToggle = document.getElementById('musicToggle');
+
+window.addEventListener('load', ()=>{
+  bgAudio.muted = false; 
+  bgAudio.play().catch(err=>console.log("Autoplay blocked:", err));
+});
+
+musicToggle.addEventListener('click', ()=>{
+  if(bgAudio.paused){ bgAudio.play(); musicToggle.textContent = "🎵 Music On"; }
+  else{ bgAudio.pause(); musicToggle.textContent = "🔇 Music Off"; }
+});
+
+// Share Modal
+const shareBtn = document.getElementById('shareBtn');
+const shareModal = document.getElementById('shareModal');
+const closeModal = document.getElementById('closeModal');
+
+shareBtn.addEventListener('click', ()=>shareModal.style.display='flex');
+closeModal.addEventListener('click', ()=>shareModal.style.display='none');
+
+document.querySelectorAll('#shareModal .shareOption').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const url = location.origin + location.pathname;
+    const platform = btn.dataset.platform;
+
+    if(platform==='whatsapp') window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(url)}`, '_blank');
+    else if(platform==='facebook') window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, '_blank');
+    else if(platform==='twitter') window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}`, '_blank');
+    else if(platform==='instagram') alert('Instagram پر براہِ راست ویب لنک شیئر نہیں ہوتا، URL دستی طور پر شیئر کریں۔');
+    else if(platform==='tiktok') alert('TikTok پر براہِ راست ویب لنک شیئر نہیں ہوتا، URL دستی طور پر شیئر کریں۔');
+    else if(platform==='youtube') alert('YouTube پر ویب لنک ڈائریکٹ شیئر نہیں ہوتا، ویڈیو بنا کر شیئر کریں۔');
+    else if(platform==='copy') navigator.clipboard.writeText(url).then(()=>alert('لنک کلپ بورڈ میں کاپی ہو گیا'));
+  });
+});
+
+// Apply query params
+(function applyFromQuery(){
+  const params = new URLSearchParams(location.search);
+  if(params.get('father')) document.getElementById('fatherName').textContent = 'ولدِ: ' + decodeURIComponent(params.get('father'));
+  if(params.get('venue')) document.getElementById('venue').textContent = 'مقام: ' + decodeURIComponent(params.get('venue'));
+  if(params.get('phone')) document.getElementById('rsvpPhone').textContent = decodeURIComponent(params.get('phone'));
+  if(params.get('msg')) document.querySelector('.msg-box.box1').textContent = decodeURIComponent(params.get('msg'));
+})();
+
+// Download PNG
+document.getElementById('downloadBtn').addEventListener('click', ()=>{
+  const card = document.getElementById('card');
+  const width = card.offsetWidth, height = card.offsetHeight;
+  const cloned = card.cloneNode(true);
+  const wrapper = document.createElement('div'); wrapper.style.width = width + 'px'; wrapper.style.height = height + 'px'; wrapper.appendChild(cloned);
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='${width}' height='${height}'><foreignObject width='100%' height='100%'>${wrapper.outerHTML}</foreignObject></svg>`;
+  const blob = new Blob([svg], {type: 'image/svg+xml;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const img = new Image();
+  img.onload = ()=>{
+    const c = document.createElement('canvas'); c.width = img.width; c.height = img.height; const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0,0,c.width,c.height); ctx.drawImage(img,0,0);
+    URL.revokeObjectURL(url);
+    const data = c.toDataURL('image/png'); const a = document.createElement('a'); a.href = data; a.download = 'invitation.png'; a.click();
+  };
+  img.src = url;
+});
+</script>
+</body>
+</html>
